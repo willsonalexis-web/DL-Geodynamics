@@ -1,0 +1,8 @@
+numpy
+torch
+ultralytics
+Pillow
+opencv-python
+matplotlib
+rasterio
+pyproj
